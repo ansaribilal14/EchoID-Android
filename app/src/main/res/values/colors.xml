@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="echoid_primary">#FF6C63FF</color>
+    <color name="echoid_primary_dark">#FF5A52D5</color>
+    <color name="echoid_secondary">#FF00D4AA</color>
+    <color name="echoid_accent">#FFFF6B9D</color>
+    <color name="echoid_background">#FF0A0A1A</color>
+    <color name="echoid_surface">#FF1A1A2E</color>
+    <color name="echoid_surface_light">#FF16213E</color>
+    <color name="echoid_text_primary">#FFFFFFFF</color>
+    <color name="echoid_text_secondary">#FFB0B0C0</color>
+    <color name="echoid_text_tertiary">#FF6B6B80</color>
+    <color name="seed">#FF6C63FF</color>
+</resources>

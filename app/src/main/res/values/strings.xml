@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EchoID</string>
+    <string name="tagline">Your music. Your story.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_ai">AI</string>
+    <string name="nav_communities">Communities</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Auth -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue your music journey</string>
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Start tracking your music identity</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="username">Username</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="or_continue_with">Or continue with</string>
+    <string name="google">Google</string>
+    <string name="github">GitHub</string>
+
+    <!-- Home -->
+    <string name="home_good_morning">Good morning</string>
+    <string name="home_good_afternoon">Good afternoon</string>
+    <string name="home_good_evening">Good evening</string>
+    <string name="continue_listening">Continue Listening</string>
+    <string name="recently_played">Recently Played</string>
+    <string name="daily_insight">Daily Insight</string>
+    <string name="friends_activity">Friends Activity</string>
+    <string name="new_releases">New Releases</string>
+    <string name="recommendations">For You</string>
+
+    <!-- Discover -->
+    <string name="discover_title">Discover</string>
+    <string name="trending">Trending</string>
+    <string name="top_albums">Top Albums</string>
+    <string name="top_artists">Top Artists</string>
+    <string name="browse_genres">Browse Genres</string>
+    <string name="nearby_listeners">Nearby Listeners</string>
+
+    <!-- Library -->
+    <string name="library_title">Library</string>
+    <string name="songs">Songs</string>
+    <string name="albums">Albums</string>
+    <string name="artists">Artists</string>
+    <string name="playlists">Playlists</string>
+    <string name="liked_songs">Liked Songs</string>
+    <string name="history">History</string>
+    <string name="downloads">Downloads</string>
+    <string name="favorites">Favorites</string>
+
+    <!-- Stats -->
+    <string name="stats_title">Stats</string>
+    <string name="listening_heatmap">Listening Heatmap</string>
+    <string name="genre_wheel">Genre Wheel</string>
+    <string name="top_songs">Top Songs</string>
+    <string name="top_artists_stat">Top Artists</string>
+    <string name="listening_hours">Listening Hours</string>
+
+    <!-- AI -->
+    <string name="ai_title">AI Assistant</string>
+    <string name="ai_personality">Music Personality</string>
+    <string name="ai_journal">Listening Journal</string>
+    <string name="ai_playlist_gen">Playlist Generator</string>
+    <string name="ai_hidden_gems">Hidden Gems</string>
+    <string name="ai_ask_placeholder">Ask anything about your music taste…</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="music_passport">Music Passport</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="share_profile">Share Profile</string>
+    <string name="badges">Badges</string>
+    <string name="achievements">Achievements</string>
+
+    <!-- Communities -->
+    <string name="communities_title">Communities</string>
+    <string name="join">Join</string>
+    <string name="members">members</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="privacy">Privacy</string>
+    <string name="connected_services">Connected Services</string>
+    <string name="appearance">Appearance</string>
+    <string name="export_data">Export Data</string>
+    <string name="import_data">Import Data</string>
+    <string name="delete_account">Delete Account</string>
+    <string name="about">About</string>
+    <string name="version">Version %1$s</string>
+
+    <!-- Common -->
+    <string name="see_all">See All</string>
+    <string name="search">Search</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="share">Share</string>
+    <string name="follow">Follow</string>
+    <string name="unfollow">Unfollow</string>
+    <string name="no_results">No results found</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">No internet connection</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading…</string>
+</resources>
